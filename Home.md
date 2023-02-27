@@ -5,4 +5,6 @@
 2023年1月にW-IOIの説明会を実施しています。
 下記は、同説明会の動画です。  
 [W-IOI説明会動画](https://zoom.us/rec/share/w5PIPkCAZ6mSMON5bZMh-ICeoadtX_Y_ku-IWIImrH6Xc-rIdSmsp9MHEmRFdTY1.OrxU_dTGJ5MW8a9J)
-## その他資料
+## クイックガイド
+Zoom録画機能を利用したオンデマンドコンテンツ作成クイックガイドはこちら。  
+[クイックガイド](https://waseda.box.com/s/swpvv7jdox31tu11hazrm89sjruu99pl)
