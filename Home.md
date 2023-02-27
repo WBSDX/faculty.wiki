@@ -13,4 +13,5 @@ Zoom録画機能を利用したオンデマンドコンテンツ作成クイッ�
 クイックガイド説明動画  
 ## オンデマンド動画のキャンパス内スタジオ撮影について
 早稲田キャンパス２６号館には、大学が運営する撮影スタジオがあります。お手元のZoom録画機能やWaseda Moodle録画機能ではなく、スタジオで、より本格的な動画を撮影したい場合は、スタジオ録画をご利用ください。  
-[スタジオ録画について](https://wnpspt.waseda.jp/teacher/teachanywhere/2020/03/23/studio/)スタジオ録画について
+[スタジオ録画について](https://wnpspt.waseda.jp/teacher/teachanywhere/2020/03/23/studio/)  
+[スタジオ録画ご利用方法説明動画](http://wcms.waseda.jp/em/5e6b4697c2f28)
