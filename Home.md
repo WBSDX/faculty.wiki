@@ -1,9 +1,10 @@
 # 2023年度100分授業開始に向けて
-早稲田大学は、2023年度から1コマ100分授業の時間割へ移行します。このことに伴い、経営管理研究科では、平日夜間の主に夜間6時限目に配当された授業を対象に、対面・オンデマンド混声型授業を導入します。これを、W-IOI（Waseda In-Person On-demand Integrated Method）と呼びます。  
+早稲田大学は、2023年度から1コマ100分授業の時間割へ移行します。このことに伴い、経営管理研究科では、平日夜間の主に夜間6時限目に配当された授業を対象に、対面・オンデマンド混成型授業を導入します。これを、W-IOI（Waseda In-Person On-demand Integrated Method）と呼びます。  
 ※なお。平日の日中や土曜日に配当される授業科目については、W-IOIの対象ではありません。
 ## 説明会資料
 2023年1月にW-IOIの説明会を実施しています。
-下記は、同説明会の動画です。  
+下記は、同説明会の関連動画です。  
+[『オンデマンド動画の収録方法について』](https://waseda.box.com/s/8rmcr28ras4zi9g3q7lr11n6gmd7er4b)（池上教授解説・約４分）
 [W-IOI説明会動画](https://zoom.us/rec/share/w5PIPkCAZ6mSMON5bZMh-ICeoadtX_Y_ku-IWIImrH6Xc-rIdSmsp9MHEmRFdTY1.OrxU_dTGJ5MW8a9J)
 ## クイックガイド
 Zoom録画機能を利用したオンデマンドコンテンツ作成クイックガイドはこちら。  
