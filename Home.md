@@ -4,8 +4,8 @@
 ## 説明会資料
 2023年1月にW-IOIの説明会を実施しています。
 下記は、同説明会の関連動画です。  
-[『オンデマンド動画の収録方法について』](https://waseda.box.com/s/8rmcr28ras4zi9g3q7lr11n6gmd7er4b)（池上教授解説・約４分）
-[W-IOI説明会動画](https://zoom.us/rec/share/w5PIPkCAZ6mSMON5bZMh-ICeoadtX_Y_ku-IWIImrH6Xc-rIdSmsp9MHEmRFdTY1.OrxU_dTGJ5MW8a9J)
+[『オンデマンド動画の収録方法について』](https://waseda.box.com/s/8rmcr28ras4zi9g3q7lr11n6gmd7er4b)（池上教授解説・約４分）  
+[W-IOI説明会動画](https://zoom.us/rec/share/w5PIPkCAZ6mSMON5bZMh-ICeoadtX_Y_ku-IWIImrH6Xc-rIdSmsp9MHEmRFdTY1.OrxU_dTGJ5MW8a9J)約27分
 ## クイックガイド
 Zoom録画機能を利用したオンデマンドコンテンツ作成クイックガイドはこちら。  
 [クイックガイド](https://waseda.box.com/s/swpvv7jdox31tu11hazrm89sjruu99pl)
