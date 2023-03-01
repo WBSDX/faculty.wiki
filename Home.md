@@ -18,6 +18,7 @@ Zoom録画機能を利用したオンデマンドコンテンツ作成クイッ�
 [スタジオ録画ご利用方法説明動画](http://wcms.waseda.jp/em/5e6b4697c2f28)（約３分）
 ## その他参考資料・動画
 [Waseda Moodleに動画コンテンツを配信するには？](https://wnpspt.waseda.jp/teacher/wsdmoodle/?cat=19)（Waseda Moodle 利用マニュアルより）
-# オンデマンド授業動画の一例（牧兼充准教授提供）
+## オンデマンド授業動画の一例（牧兼充准教授提供）
 [ケース・メソッドの学び方](https://www.youtube.com/watch?v=GGpis50uPCI)（約9分）  
-[ビジネス・プロフェッショナルのためのサイエンス セッション 01 モジュール 01](https://www.youtube.com/watch?v=iihGYge_BFw)（約11分）
+[ビジネス・プロフェッショナルのためのサイエンス セッション 01 モジュール 01](https://www.youtube.com/watch?v=iihGYge_BFw)（約11分）  
+※２本目の「ビジネス・プロフェッショナル・・」は、牧准教授が、早稲田キャンパス２６号館スタジオで収録したものです。
