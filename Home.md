@@ -11,7 +11,9 @@ Zoom録画機能を利用したオンデマンドコンテンツ作成クイッ�
 [クイックガイド](https://waseda.box.com/s/swpvv7jdox31tu11hazrm89sjruu99pl)
 ## クイックガイド説明動画
 上記のクイックガイドに沿った説明動画はこちら。  
-クイックガイド説明動画  
+[クイックガイド Part1（Zoomアプリをインストールする）](https://waseda.box.com/s/y0iprtetlcbvft7driuq0l6nmry8l7hs)  
+[クイックガイド Part2（Zoomを使って収録する）](https://waseda.box.com/s/nk42augrv7vgw5sidbx9s5bjjaypz4d2)  
+[クイックガイド Part3（Zoom録画ファイルを確認してトリミングする）](https://waseda.box.com/s/92mdyxjvlzteryu3cjgy66pglt9qrud8)
 ## オンデマンド動画のキャンパス内スタジオ撮影について
 早稲田キャンパス２６号館には、大学が運営する撮影スタジオがあります。お手元のZoom録画機能やWaseda Moodle録画機能ではなく、スタジオで、より本格的な動画を撮影したい場合は、スタジオ録画をご利用ください。  
 [スタジオ収録について](https://wnpspt.waseda.jp/teacher/teachanywhere/2020/03/23/studio/)  
