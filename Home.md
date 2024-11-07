@@ -9,7 +9,7 @@
 [W-IOI説明会動画](https://zoom.us/rec/share/w5PIPkCAZ6mSMON5bZMh-ICeoadtX_Y_ku-IWIImrH6Xc-rIdSmsp9MHEmRFdTY1.OrxU_dTGJ5MW8a9J)（澁谷教授解説・約27分）
 ## クイックガイド
 Zoom録画機能を利用したオンデマンドコンテンツ作成クイックガイドはこちら。  
-[クイックガイド](https://waseda.box.com/s/swpvv7jdox31tu11hazrm89sjruu99pl)
+[クイックガイド](https://waseda.box.com/s/8dbm79t5gf424slopwyk7npujmgcxiob)
 ## クイックガイド説明動画
 上記のクイックガイドに沿った説明動画はこちら。（WBS DX委員会 工藤紀篤先生解説）  
 [クイックガイド Part1（Zoomアプリをインストールする）](https://waseda.box.com/s/y0iprtetlcbvft7driuq0l6nmry8l7hs)（約2分）  
