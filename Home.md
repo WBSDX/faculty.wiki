@@ -4,7 +4,8 @@
 ## 説明会資料
 2023年1月にW-IOIの説明会を実施しています。
 下記は、同説明会の関連資料です。  
-[『夜間主科目へのＷ-ＩＯＩ導入について』](https://waseda.box.com/s/5o0zwoeptge7mkgda6g1g2evs1uos8x9)（パワーポイント資料）  
+[『夜間主科目へのＷ-ＩＯＩ導入について(依頼文)』](https://waseda.box.com/s/gj3hr6tdyuq9r802sobbmwscsiqhenbo)  
+[『夜間主科目へのＷ-ＩＯＩ導入について(説明会資料)』](https://waseda.box.com/s/5o0zwoeptge7mkgda6g1g2evs1uos8x9) 
 [『オンデマンド動画の収録方法について』](https://waseda.box.com/s/8rmcr28ras4zi9g3q7lr11n6gmd7er4b)（池上教授解説・約４分）  
 ## Zoomアカウントの作成
 早稲田大学が契約している教育機関向けZoomライセンス(大規模配信可、ミーティング時間制限なし)を利用可能です。
