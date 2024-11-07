@@ -3,10 +3,13 @@
 ※なお。平日の日中や土曜日に配当される授業科目については、W-IOIの対象ではありません。
 ## 説明会資料
 2023年1月にW-IOIの説明会を実施しています。
-下記は、同説明会の関連動画です。  
+下記は、同説明会の関連資料です。  
 [『夜間主科目へのＷ-ＩＯＩ導入について』](https://waseda.box.com/s/5o0zwoeptge7mkgda6g1g2evs1uos8x9)（パワーポイント資料）  
 [『オンデマンド動画の収録方法について』](https://waseda.box.com/s/8rmcr28ras4zi9g3q7lr11n6gmd7er4b)（池上教授解説・約４分）  
-[W-IOI説明会動画](https://zoom.us/rec/share/w5PIPkCAZ6mSMON5bZMh-ICeoadtX_Y_ku-IWIImrH6Xc-rIdSmsp9MHEmRFdTY1.OrxU_dTGJ5MW8a9J)（澁谷教授解説・約27分）
+## Zoomアカウントの作成
+早稲田大学が契約している教育機関向けZoomライセンス(大規模配信可、ミーティング時間制限なし)を利用可能です。
+[『Zoomアカウント利用案内 | 早稲田大学ITサービスナビ](https://support.waseda.jp/it/s/zoom?language=ja)
+※早稲田のZoomライセンスでは録画データをクラウドに保存することができます。Zoomのストレージは早稲田大学の全ユーザーで共有しているため、クラウドの録画データは14日間（2週間）経過後、自動的に削除されます。これより長い期間視聴させたい場合、あるいは記録として保管しておきたい場合は、保存期間内にWaseda Moodleやご自身のPCに保存してください。
 ## クイックガイド
 Zoom録画機能を利用したオンデマンドコンテンツ作成クイックガイドはこちら。  
 [クイックガイド](https://waseda.box.com/s/8dbm79t5gf424slopwyk7npujmgcxiob)
