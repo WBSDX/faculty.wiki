@@ -4,7 +4,7 @@
 ## 説明会資料
 2023年1月にW-IOIの説明会を実施しています。
 下記は、同説明会の関連動画です。  
-[『夜間主科目へのＷ-ＩＯＩ導入について』](https://waseda.box.com/s/fgahz9w8rgmgh5mt9xwwb4snoakhxz4r)（パワーポイント資料）  
+[『夜間主科目へのＷ-ＩＯＩ導入について』](https://waseda.box.com/s/5o0zwoeptge7mkgda6g1g2evs1uos8x9)（パワーポイント資料）  
 [『オンデマンド動画の収録方法について』](https://waseda.box.com/s/8rmcr28ras4zi9g3q7lr11n6gmd7er4b)（池上教授解説・約４分）  
 [W-IOI説明会動画](https://zoom.us/rec/share/w5PIPkCAZ6mSMON5bZMh-ICeoadtX_Y_ku-IWIImrH6Xc-rIdSmsp9MHEmRFdTY1.OrxU_dTGJ5MW8a9J)（澁谷教授解説・約27分）
 ## クイックガイド
